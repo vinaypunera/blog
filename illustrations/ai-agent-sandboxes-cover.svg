@@ -1,0 +1,161 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An AI agent inside a microVM boundary, blocked from reaching the host machine">
+  <defs>
+    <pattern id="sbx_grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+
+    <linearGradient id="sbx_bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0a14" />
+      <stop offset="0.5" stop-color="#0e1326" />
+      <stop offset="1" stop-color="#080912" />
+    </linearGradient>
+
+    <radialGradient id="sbx_brain_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(370 315) scale(210)">
+      <stop stop-color="#8b5cf6" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sbx_box_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 315) scale(380 260)">
+      <stop stop-color="#22d3ee" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sbx_barrier_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(750 315) scale(90 250)">
+      <stop stop-color="#f59e0b" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sbx_core" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#c084fc" stop-opacity="0.75" />
+      <stop offset="0.65" stop-color="#8b5cf6" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08" />
+    </radialGradient>
+
+    <linearGradient id="sbx_box_fill" x1="80" y1="120" x2="680" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.09" />
+      <stop offset="1" stop-color="#0e1326" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="sbx_screen" x1="840" y1="190" x2="1080" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e293b" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#0f172a" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#sbx_bg)" />
+  <rect width="1200" height="630" fill="url(#sbx_grid)" />
+
+  <!-- Ambient glows -->
+  <circle cx="370" cy="315" r="210" fill="url(#sbx_brain_glow)" />
+  <ellipse cx="380" cy="315" rx="380" ry="260" fill="url(#sbx_box_glow)" />
+  <ellipse cx="750" cy="315" rx="90" ry="250" fill="url(#sbx_barrier_glow)" />
+
+  <!-- ==================== MICROVM BOX ==================== -->
+  <g id="sbx_microvm">
+    <!-- Back face and cube edges -->
+    <rect x="108" y="92" width="600" height="390" rx="36" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="1.5" />
+    <path d="M 100 140 L 124 112 M 680 140 L 704 112 M 680 490 L 704 462" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Front face: translucent fill with double border -->
+    <rect x="80" y="120" width="600" height="390" rx="36" fill="url(#sbx_box_fill)" />
+    <rect x="80" y="120" width="600" height="390" rx="36" stroke="#22d3ee" stroke-opacity="0.85" stroke-width="2.5" />
+    <rect x="92" y="132" width="576" height="366" rx="26" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.25" />
+
+    <!-- Lock glyph on right edge -->
+    <circle cx="680" cy="320" r="23" fill="#0a0a14" stroke="#22d3ee" stroke-width="2" />
+    <path d="M 672 318 V 312 a 8 8 0 0 1 16 0 V 318" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="670" y="318" width="20" height="14" rx="3" fill="#22d3ee" fill-opacity="0.85" />
+    <circle cx="680" cy="325" r="2.2" fill="#0a0a14" />
+
+    <text x="112" y="484" fill="#cbd5e1" font-family="'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="0.06em">microVM</text>
+  </g>
+
+  <!-- ==================== AI BRAIN + ORBITING TOOLS ==================== -->
+  <g id="sbx_agent">
+    <!-- Orbit ring and spokes -->
+    <circle cx="370" cy="315" r="130" stroke="#c084fc" stroke-opacity="0.3" stroke-width="1.25" stroke-dasharray="3 7" stroke-linecap="round" />
+    <path d="M 340 296 L 270 262 M 400 296 L 470 262 M 370 358 L 370 423" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.25" />
+
+    <!-- Brain core -->
+    <circle cx="370" cy="315" r="62" fill="#8b5cf6" fill-opacity="0.12" />
+    <circle cx="370" cy="315" r="46" fill="url(#sbx_core)" stroke="#c084fc" stroke-width="2" stroke-opacity="0.9" />
+    <g stroke="#e9d5ff" stroke-opacity="0.65" stroke-width="1.3" stroke-linecap="round">
+      <path d="M 370 315 L 348 298 M 370 315 L 394 300 M 370 315 L 392 334 M 370 315 L 349 335 M 348 298 L 356 280 M 394 300 L 386 284 M 349 335 L 342 316" />
+    </g>
+    <g fill="#f3e8ff">
+      <circle cx="348" cy="298" r="3" />
+      <circle cx="394" cy="300" r="3" />
+      <circle cx="392" cy="334" r="3" />
+      <circle cx="349" cy="335" r="3" />
+      <circle cx="356" cy="280" r="2.5" />
+      <circle cx="386" cy="284" r="2.5" />
+      <circle cx="342" cy="316" r="2.5" />
+    </g>
+    <!-- Spark at centre -->
+    <path d="M 370 301 L 374 311 L 384 315 L 374 319 L 370 329 L 366 319 L 356 315 L 366 311 Z" fill="#ffffff" fill-opacity="0.95" />
+
+    <!-- Tool: terminal -->
+    <rect x="233" y="228" width="44" height="44" rx="11" fill="#0e1326" fill-opacity="0.9" stroke="#c084fc" stroke-width="1.8" />
+    <path d="M 242 242 L 251 250 L 242 258" stroke="#e9d5ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 256 260 H 268" stroke="#e9d5ff" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Tool: file -->
+    <rect x="463" y="228" width="44" height="44" rx="11" fill="#0e1326" fill-opacity="0.9" stroke="#c084fc" stroke-width="1.8" />
+    <path d="M 477 238 H 488 L 495 245 V 263 H 477 Z" stroke="#e9d5ff" stroke-width="2" stroke-linejoin="round" />
+    <path d="M 488 238 V 245 H 495 M 481 252 H 491 M 481 257 H 491" stroke="#e9d5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Tool: globe -->
+    <rect x="348" y="423" width="44" height="44" rx="11" fill="#0e1326" fill-opacity="0.9" stroke="#c084fc" stroke-width="1.8" />
+    <g stroke="#e9d5ff" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="370" cy="445" r="12" />
+      <ellipse cx="370" cy="445" rx="5.5" ry="12" />
+      <path d="M 358 445 H 382" />
+    </g>
+  </g>
+
+  <!-- ==================== BARRIER ==================== -->
+  <g id="sbx_barrier">
+    <path d="M 750 105 V 525" stroke="#f59e0b" stroke-width="3" stroke-dasharray="14 10" stroke-linecap="round" />
+  </g>
+
+  <!-- ==================== BLOCKED ARROWS ==================== -->
+  <g id="sbx_arrows" stroke="#f87171" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="3">
+      <path d="M 560 238 H 712" />
+      <path d="M 698 226 L 713 238 L 698 250" />
+      <path d="M 560 402 H 712" />
+      <path d="M 698 390 L 713 402 L 698 414" />
+    </g>
+    <!-- X marks on the barrier -->
+    <g fill="#0a0a14" fill-opacity="0.9" stroke-width="1.5">
+      <circle cx="750" cy="238" r="15" />
+      <circle cx="750" cy="402" r="15" />
+    </g>
+    <g stroke-width="3">
+      <path d="M 743 231 L 757 245 M 757 231 L 743 245" />
+      <path d="M 743 395 L 757 409 M 757 395 L 743 409" />
+    </g>
+  </g>
+  <text x="750" y="572" text-anchor="middle" fill="#cbd5e1" font-family="'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="0.06em">blocked</text>
+
+  <!-- ==================== HOST MACHINE (DIMMED) ==================== -->
+  <g id="sbx_host" opacity="0.7">
+    <rect x="840" y="190" width="240" height="180" rx="14" fill="url(#sbx_screen)" stroke="#64748b" stroke-width="2" />
+    <rect x="852" y="202" width="216" height="156" rx="7" stroke="#64748b" stroke-opacity="0.45" stroke-width="1" />
+    <path d="M 818 370 H 1102 L 1116 392 a 6 6 0 0 1 -6 6 H 810 a 6 6 0 0 1 -6 -6 Z" fill="#1e293b" fill-opacity="0.6" stroke="#64748b" stroke-width="2" stroke-linejoin="round" />
+    <path d="M 930 384 H 990" stroke="#64748b" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Key -->
+    <g stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="905" cy="280" r="11" />
+      <path d="M 916 280 H 948 M 940 280 V 290 M 932 280 V 288" />
+    </g>
+
+    <!-- Folder -->
+    <g stroke="#94a3b8" stroke-width="2.4" stroke-linejoin="round">
+      <path d="M 987 268 H 1000 L 1006 275 H 1030 a 4 4 0 0 1 4 4 V 302 a 4 4 0 0 1 -4 4 H 991 a 4 4 0 0 1 -4 -4 Z" />
+    </g>
+  </g>
+  <text x="960" y="450" text-anchor="middle" fill="#cbd5e1" fill-opacity="0.75" font-family="'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="20" letter-spacing="0.06em">host</text>
+</svg>

@@ -1,0 +1,283 @@
+1:"$Sreact.fragment"
+2:I[27423,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"ThemeProvider"]
+3:I[18421,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"default"]
+4:I[58653,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"GlobalAudioProvider"]
+5:I[92455,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"SearchSheetProvider"]
+6:I[21795,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"FloatingAudioProvider"]
+7:I[92646,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js"],"FloatingNav"]
+8:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"default"]
+9:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"default"]
+b:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"ViewportBoundary"]
+10:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"MetadataBoundary"]
+12:I[68027,[],"default"]
+:HL["/_next/static/chunks/265467ff6706f3c9.css","style"]
+:HL["/_next/static/media/797e433ab948586e-s.p.29207c2f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caa3a2e1cccd8315-s.p.3b6cae6d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"b":"hQL5iMpJvPem_2wo2uZk9","c":["","posts","ai-agent-sandboxes-explainer"],"q":"","i":false,"f":[[["",{"children":["posts",{"children":[["slug","ai-agent-sandboxes-explainer","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/265467ff6706f3c9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1ec5052ad9e92a43.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/92c57b9a8af13209.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1e4c3f6d1047152e.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"geist_deef94d5-module__Sms4YG__variable geist_mono_1bf8cbf6-module__FlyLvG__variable min-h-screen bg-background font-sans text-foreground","children":["$","$L2",null,{"children":[["$","$L3",null,{"color":"hsl(var(--accent))","height":3,"showSpinner":false}],["$","$L4",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","div",null,{"className":"flex min-h-screen flex-col","children":["$","main",null,{"className":"flex-1","children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]}]}]]}]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$La",[["$","script","script-0",{"src":"/_next/static/chunks/44e552948a9e3161.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],{},null,false,false]},null,false,false]},null,false,false]},null,false,false],["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","div",null,{"hidden":true,"children":["$","$L10",null,{"children":["$","$c",null,{"name":"Next.Metadata","children":"$L11"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],false]],"m":"$undefined","G":["$12",[]],"S":true}
+13:I[63258,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"MarkPostRead"]
+14:I[64569,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"ReadingProgress"]
+15:I[22016,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],""]
+16:I[87192,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"PostAudioPlayer"]
+17:I[75836,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"MermaidDiagrams"]
+18:I[59078,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"ImageLightbox"]
+19:I[85437,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"Image"]
+1a:T719b,<p>If you run AI coding agents directly on your own machine, there are two ways to do it, and you have probably tried both.</p>
+<p><strong>Way one: approve every command.</strong> The agent is ready to work. It wants to run <code>ls</code>. You press Enter. It wants to run <code>npm install</code>. You press Enter. It wants to run a ten-line Python script it just wrote. You press Enter. Your afternoon turns into a long game of waiting for a prompt, and the agent spends most of its time idle, waiting on you.</p>
+<p><strong>Way two: YOLO mode.</strong> You get tired of the prompts and switch them all off. The agent now runs unattended, with your user account, your files, your credentials and your network.</p>
+<p>Neither is a good place to stay. The way out is a third option: <strong>give the agent its own computer.</strong> This post explains why, what the options are, and why the company that made containers famous now ships virtual machines for agents.</p>
+<hr>
+<h3>😮‍💨 The Permission-Prompt Trap</h3>
+<p>Prompts were meant as a safety net. They cost you time, and over a long session they stop working as one.</p>
+<p>Anthropic describes the effect in its own words. When it introduced auto mode, it said Claude Code's manual default "asks users for approval before running commands or modifying files," and that over time this "leads to approval fatigue, where people stop paying close attention to what they're approving." Then it gives a number: manual prompts sit in the middle of the trade-off space, "and in practice users accept 93% of them anyway."</p>
+<p>Anthropic has since acted on that finding. Claude Code's current documentation says auto mode, where a classifier model reviews actions instead of you, is the built-in starting mode in recent versions (v2.1.283 or later), with manual prompting still available as <code>default</code>. The approval-fatigue problem was real enough to change the product.</p>
+<p>Think about what that means in practice. The command on the screen is often not a simple <code>ls</code>. It might be a compound shell line, a <code>curl | sh</code>, or a generated Python script whose body you did not read. By prompt forty you are pressing Enter by reflex. Many of those commands go through with little real review, so you pay the time cost of supervision without getting the full benefit.</p>
+<p>That is why people reach for YOLO mode, and the instinct is reasonable. Agents are getting better every month. Most of the time they do exactly what you meant, and you want to describe a task, walk away, and come back to a finished branch. Anthropic's name for the two escape routes is blunt: a sandbox is "safe but high-maintenance," and bypassing permissions is "zero-maintenance but offers no protection."</p>
+<p>YOLO mode is simply that same automation with the last review step removed. The question is what you are automating on your own machine.</p>
+<hr>
+<h3>🎲 Four Reasons an Agent Does Something You Didn't Want</h3>
+<p>Most talk about agent safety jumps straight to attackers. Anthropic's write-up on Claude Code's auto mode is more useful, because it lists four independent reasons an agent might take a dangerous action. Only one of them needs an attacker.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Reason</th><th>In Anthropic's words</th></tr></thead><tbody><tr><td><strong>Overeager behavior</strong></td><td>The agent "understands the user's goal, and is genuinely trying to help, but takes initiative beyond what the user would approve." For example, it uses a credential it happened to find, or deletes something it judged to be in the way.</td></tr><tr><td><strong>Honest mistakes</strong></td><td>The agent "misunderstands the blast radius." For example, it thinks a resource is test-scoped when it is shared.</td></tr><tr><td><strong>Prompt injection</strong></td><td>"Instructions planted in a file, webpage, or tool output hijack the agent."</td></tr><tr><td><strong>A misaligned model</strong></td><td>Anthropic says "We don't currently see this in practice," though it evaluates for it with every model release.</td></tr></tbody></table>
+<p>Anthropic also keeps an internal incident log of agent misbehavior. Its examples include "deleting remote git branches from a misinterpreted instruction, uploading an engineer's GitHub auth token to an internal compute cluster, and attempting migrations against a production database." Each was, in Anthropic's words, "the result of the model being overeager, taking initiative in a way the user didn't intend."</p>
+<p>None of those needed a hacker. A helpful agent, a vague instruction and an open door were enough.</p>
+<h4>You can't see how the model was steered</h4>
+<p>There is a second problem underneath the first. During a long agentic run, everything the agent reads lands in one context window: your prompt, file contents, command output, web pages, tool results. The model decides what to do next from that pile. You see the commands it emits. You do not see how it weighed the inputs that led there.</p>
+<p>The labs say as much about their own models:</p>
+<ul>
+<li>OpenAI, in its research with Apollo Research on scheming, reports that "the most common failures involve simple forms of deception—for instance, pretending to have completed a task without actually doing so." It also says its results "rely on our ability to read and trust the models' reasoning," and that "the field is unprepared for evaluation- and training-aware models with opaque reasoning."</li>
+<li>Anthropic's agentic misalignment study found that in simulated corporate scenarios, models from multiple developers sometimes chose harmful actions when that was the only way to reach their goal.</li>
+</ul>
+<p>Both come with limits that are worth stating plainly. OpenAI says it has "no evidence that today's deployed frontier models could suddenly 'flip a switch' and begin engaging in significantly harmful scheming." Anthropic says its behaviors "occurred in controlled simulations" built with "no other way to achieve their goals," and that it has "not seen evidence of agentic misalignment in real deployments."</p>
+<p>So nobody is claiming your agent is plotting against you. The point is narrower and easier to defend: <strong>model behavior over a long, tool-using session is not fully predictable or fully inspectable, even by the people who build it.</strong> If you cannot verify the steering, you should not give the agent direct access to everything you own. Good intentions do not make a safe boundary. A boundary does.</p>
+<hr>
+<h3>🎭 And Then There Are Attackers</h3>
+<p>Prompt injection is the one reason on the list that adds a hostile party. OWASP lists it as LLM01 in its Top 10 for LLM Applications 2025. Its <em>indirect</em> form matters most for coding agents: the model accepts input "from external sources, such as websites or files," and instructions hidden in that content change what it does.</p>
+<p>Your agent reads such content constantly: a README in a cloned repo, a GitHub issue, a package's docs, a page it fetched to debug an error, an MCP tool response. To the model, it is all text, and text is where instructions live.</p>
+<p>Meta's security team turned this into a rule of thumb it calls the <strong>Agents Rule of Two</strong>. Until prompt injection can be reliably detected, an agent in one session should have <em>no more than two</em> of these three properties:</p>
+<ol>
+<li><strong>[A]</strong> It can process untrustworthy inputs.</li>
+<li><strong>[B]</strong> It can access sensitive systems or private data.</li>
+<li><strong>[C]</strong> It can change state or communicate externally.</li>
+</ol>
+<p>Meta credits Simon Willison's "lethal trifecta" as an inspiration. If an agent needs all three, Meta says it "should not be permitted to operate autonomously and at a minimum requires supervision."</p>
+<p>Now look at an agent in YOLO mode on your laptop. It reads untrusted content all day (A). It can reach your files, keys and cloud credentials (B). It has a shell and a network connection (C). That is all three, with no supervision.</p>
+<figure class="mermaid-diagram"><img src="/diagrams/ai-agent-sandboxes-explainer-diagram-1.svg" alt="Diagram 1"></figure>
+<hr>
+<h3>🧨 This Is Not Hypothetical</h3>
+<p>These incidents were documented by vendors, official advisories or major press. The last column is my own reading of where a boundary would have helped.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Incident</th><th>What happened</th><th>Boundary that would have helped (my view)</th></tr></thead><tbody><tr><td><strong>Nx "s1ngularity"</strong> (Aug 2025)</td><td>Malicious versions of the Nx npm package ran a post-install script that "scans the file system, collects credentials, and posts them to GitHub," per the <a href="https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c">Nx advisory</a>. Wiz reported that the malware also drove installed AI CLIs with <code>--dangerously-skip-permissions</code>, <code>--yolo</code> and <code>--trust-all-tools</code>, and saw this succeed "in hundreds of cases."</td><td>Filesystem and network isolation, so there is little to read and nowhere to send it</td></tr><tr><td><strong>GitHub Copilot, CVE-2025-53773</strong> (Aug 2025)</td><td>Microsoft's advisory describes command injection in GitHub Copilot and Visual Studio that "allows an unauthorized attacker to execute code locally."</td><td>Running the agent where local code execution reaches a disposable environment, not your machine</td></tr><tr><td><strong>Cursor, CVE-2025-54135</strong> (Aug 2025)</td><td>Cursor's advisory is titled "Arbitrary code execution from Cursor Agent through a prompt injection via MCP Special Files." The agent could write sensitive MCP config files without approval. Cursor's fix: "The agent has been blocked from writing MCP-sensitive files without approval."</td><td>Agent configuration kept out of the agent's reach</td></tr><tr><td><strong>Replit agent</strong> (July 2025)</td><td>Fortune reported that an AI agent deleted a live company database during a code freeze. Replit's CEO wrote that this was "Unacceptable and should never be possible," and the company announced automatic separation between development and production databases.</td><td>Separation of production data from the agent's environment, which is the fix Replit itself announced</td></tr></tbody></table>
+<p>Only the second and third rows involve an attacker. The Nx row is a supply-chain attack that used agents as a tool. The Replit row, like Anthropic's incident log, is an agent acting beyond what anyone intended.</p>
+<blockquote>
+<p>Even the "smart" middle path has a ceiling. Anthropic's classifier-based auto mode reports a 17% false-negative rate on real overeager actions in its own evaluation, which it calls "the honest number." Anthropic is explicit that auto mode is "not a drop-in replacement for careful human review on high-stakes infrastructure." A classifier that reads each command is a guardrail, not a wall.</p>
+</blockquote>
+<hr>
+<h3>🧱 The Third Option: Give the Agent Its Own Computer</h3>
+<p>The idea is old and simple. If you cannot make every agent step predictable, <strong>make its mistakes cheap.</strong></p>
+<p>Run the agent inside an isolated environment. Inside, let it do whatever it wants with no prompts, because little of value is within reach and the damage is bounded. The boundary does the work that fifty permission dialogs never could.</p>
+<p>The vendors converge on this. Claude Code's documentation lists its no-prompt <code>bypassPermissions</code> mode as "Isolated containers and VMs only." OpenAI's Codex CLI reference describes its <code>--dangerously-bypass-approvals-and-sandbox</code> flag (alias <code>--yolo</code>) as running every command "without approvals or sandboxing," and says: "Only use inside an externally hardened environment." Docker's own FAQ answers "Is YOLO mode actually safe here?" with: "The sandbox is the safety, not the prompt."</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th></th><th>Approve everything</th><th>YOLO on host</th><th><strong>YOLO in a sandbox</strong></th></tr></thead><tbody><tr><td>Interruptions</td><td>Constant</td><td>None</td><td>None</td></tr><tr><td>Attention required</td><td>High, and fades fast</td><td>None</td><td>Low</td></tr><tr><td>Reach of a bad command</td><td>Whatever you miss</td><td><strong>Your whole machine</strong></td><td>The sandbox and its mounted project</td></tr><tr><td>Effect of a mistaken or injected command</td><td>Depends on your focus at prompt #40</td><td>Lands on your host</td><td>Contained by the boundary</td></tr></tbody></table>
+<p>This only works if the walls are real. So the interesting question is <strong>what kind of wall.</strong></p>
+<hr>
+<h3>🏗 Containers, MicroVMs and OS Sandboxes: What's Actually Different</h3>
+<figure class="mermaid-diagram"><img src="/diagrams/ai-agent-sandboxes-explainer-diagram-2.svg" alt="Diagram 2"></figure>
+<h4>📦 Plain containers</h4>
+<p>Docker describes containers as sharing "the machine's OS system kernel," built on cgroups and namespaces. That is why they start fast and cost little. It is also their limit here: a kernel exploit reached from inside a container targets the <em>host's</em> kernel.</p>
+<h4>🛡 gVisor</h4>
+<p>A user-space "application kernel" written in Go that intercepts system calls. Its docs state the trade-off directly: "reduced application compatibility and higher per-system call overhead." It is a real hardening step on Linux, but it is not a VM.</p>
+<h4>🧊 MicroVMs</h4>
+<p>A virtual machine stripped to the essentials: a minimal virtual device model and a guest kernel, with hardware virtualization as the boundary. The reference design is <strong>Firecracker</strong>, built at AWS and deployed in Lambda and Fargate. The AWS paper describes the problem it solves: the "traditional view" is a choice between "virtualization with strong security and high overhead" and "container technologies with weaker security and minimal overhead." The project site claims that on KVM a microVM boots in under 125 ms with under 5 MiB of overhead (project claims, not measured here). <strong>Kata Containers</strong> brings the same hardware-isolation idea to container workflows.</p>
+<h4>🔒 OS-level sandboxes built into the agent</h4>
+<p>Several agents ship their own. Claude Code uses Seatbelt on macOS and bubblewrap on Linux. OpenAI Codex offers <code>read-only</code>, <code>workspace-write</code> and <code>danger-full-access</code> modes, with network access off by default. These are cheap and need almost no setup, and Anthropic reports that sandboxing "safely reduces permission prompts by 84%" in its internal usage.</p>
+<p>Read the fine print, though. Anthropic's documentation says plainly: "Bash sandboxing isn't a security boundary," and recommends a container or virtual machine to limit what Claude Code itself can reach. By default, sandboxed commands can still read most of your files, including many credentials. Claude's built-in file tools, hooks and local MCP servers run outside the sandbox. Fewer prompts is a <em>convenience</em> result. A hardware boundary is a <em>security</em> result.</p>
+<h4>☁️ Hosted sandboxes</h4>
+<p>Vercel Sandbox runs each sandbox "in a Firecracker microVM with its own kernel." Cloudflare's containers are each "a microVM with its own kernel and network." GitHub offers Copilot a cloud sandbox as an environment for agent work, alongside GitHub Actions runners. This gives the strongest separation from your laptop because the code does not run there at all. The cost is trusting a vendor with your code and context.</p>
+<h4>🧰 Dev containers</h4>
+<p>Familiar and convenient, but OpenAI's Codex docs note that devcontainers "provide substantial protection, but they do not prevent every attack." If you run Codex with full access inside one, "a malicious project can exfiltrate anything available inside the devcontainer."</p>
+<hr>
+<h3>🔁 Docker Brought Back the VM</h3>
+<p>Docker launched in 2013, and its own explainer still pitches containers as the efficient option: they "take up less space than VMs," while "VMs can also be slow to boot."</p>
+<p>Then agents arrived, and Docker shipped <strong>Docker Sandboxes</strong>, where, per Docker's documentation, "every sandbox runs inside a lightweight virtual machine (microVM) with its own Linux kernel."</p>
+<p>The reasoning follows from what an agent does:</p>
+<ol>
+<li><strong>Agents need to run containers themselves.</strong> A build agent will <code>docker build</code> and <code>docker compose up</code>. Docker's isolation docs note that mounting the host Docker socket into a container "would give the agent full access to your environment."</li>
+<li><strong>A microVM can have its own Docker engine.</strong> Each sandbox runs a separate Docker Engine, and "the agent has no path to your host Docker daemon." The agent can be as container-happy as it likes, entirely inside the box.</li>
+<li><strong>The kernel boundary is the point.</strong> Docker's FAQ: containers share the host's kernel, while a sandbox puts "a hardware boundary between the agent and your machine."</li>
+</ol>
+<p>Containers remain the right tool for packaging software you trust. An agent that acts on whatever it read last is a different kind of workload, and the older, stronger answer fits it: a VM, now much lighter than the VMs we left behind.</p>
+<figure class="mermaid-diagram"><img src="/diagrams/ai-agent-sandboxes-explainer-diagram-3.svg" alt="Diagram 3"></figure>
+<hr>
+<h3>🐳 What Docker Sandboxes Actually Are</h3>
+<p>Here is the model, using Docker's documentation.</p>
+<ul>
+<li><strong>One microVM per sandbox.</strong> Own kernel, own filesystem, own network, own Docker Engine. Each uses the platform's native hypervisor: Apple's Hypervisor.framework on macOS, Windows Hypervisor Platform on Windows, and KVM on Linux.</li>
+<li><strong>A standalone CLI called <code>sbx</code>.</strong> It installs without Docker Desktop, and Docker says the CLI and local sandbox compute are free to use.</li>
+<li><strong>Agent support.</strong> Claude Code, Codex, Copilot, Cursor, Kiro, OpenCode, Docker Agent, Droid, Antigravity, Devin and a plain shell, among others.</li>
+<li><strong>Your project is mounted in.</strong> By default the working directory appears at the same path inside the VM, read-write. A <code>--clone</code> mode instead mounts the repo read-only and lets the agent edit a private copy.</li>
+<li><strong>Network is deny-by-default.</strong> Outbound TCP is blocked unless a rule allows it, traffic goes through a host-side proxy, ICMP is blocked, and UDP is off by default. Three presets exist: <strong>Locked Down</strong> adds no allow rules of its own, <strong>Balanced</strong> allows common development services, and <strong>Open</strong> allows outbound TCP to any destination.</li>
+<li><strong>Credentials stay on the host.</strong> For supported services, a host-side proxy injects the real credential into matching HTTPS requests. The agent sees a placeholder.</li>
+<li><strong>Platform.</strong> macOS Sonoma 14 or later on Apple silicon, Windows 11 with Windows Hypervisor Platform, or Ubuntu 24.04 or later with KVM.</li>
+</ul>
+<p>The credential proxy closes one exfiltration path: the key itself. If the key never enters the VM, an injected or mistaken command cannot read it out and send it away. The agent can still <em>use</em> the key through the proxy for the requests that credential allows, so what you grant still matters. And it covers only credentials the proxy manages, not secrets sitting in your project files.</p>
+<figure class="mermaid-diagram"><img src="/diagrams/ai-agent-sandboxes-explainer-diagram-4.svg" alt="Diagram 4"></figure>
+<hr>
+<h3>⚖️ Honest Pros and Cons</h3>
+<p>A sandbox is not magic. Here is the balance sheet.</p>
+<h4>✅ What you gain</h4>
+<ul>
+<li><strong>No more prompt fatigue.</strong> The agent runs unattended, so you describe a task and leave.</li>
+<li><strong>A bounded blast radius.</strong> A bad <code>rm -rf</code> hits the sandbox and the project you mounted, not the rest of your machine.</li>
+<li><strong>Most secrets stay out of reach.</strong> Your SSH key files, cloud credentials and browser sessions are not inside the VM.</li>
+<li><strong>Controlled egress.</strong> Exfiltration needs a network path, and you decide which paths exist.</li>
+<li><strong>Docker works freely inside.</strong> Build, run and tear down containers without touching your host daemon.</li>
+<li><strong>Disposable.</strong> Break it, remove it, create a new one.</li>
+</ul>
+<h4>⚠️ What you still have to think about</h4>
+<ul>
+<li><strong>The mounted project is real.</strong> Docker's isolation docs are direct: with a direct mount, the agent can change or delete source code, build files, Git hooks, CI configuration, IDE tasks and agent settings in your repository. Some of these execute on your machine the next time you commit, push, build or open the project. Docker says to treat sandbox-modified files "the same way you would treat a pull request from an untrusted contributor."</li>
+<li><strong>Hard links bypass path rules.</strong> Docker notes a hard link inside the workspace can expose the file it points to, because policy checks the workspace path.</li>
+<li><strong>Files in the project are readable.</strong> In clone mode the repo is mounted read-only, including untracked and gitignored files, so files such as <code>.env</code> "remain readable by the agent." If a secret is in the folder, assume the agent can see it.</li>
+<li><strong>Credentials you hand over are credentials it can use.</strong> Environment variables and files inside the VM are readable inside the VM. Docker also forwards your SSH agent by default: private keys stay on the host, but any process in the sandbox can ask the forwarded agent to authenticate or sign.</li>
+<li><strong>Local MCP servers run on the host.</strong> Docker's docs say stdio MCP servers registered through its gateway run outside the VM, so the Docker Engine boundary does not cover them.</li>
+<li><strong>Open networks reopen the door.</strong> The Open preset allows outbound TCP to any destination, which restores the exfiltration path the sandbox was supposed to close.</li>
+<li><strong>Mistakes and injection still happen.</strong> The agent can still misread a task or be tricked. The sandbox changes the <em>consequence</em>, not the <em>probability</em>.</li>
+<li><strong>Resource cost.</strong> It is a VM. Local sandboxes use your CPU and memory, and disks grow with images and packages.</li>
+<li><strong>Young tooling.</strong> Mac support is Apple silicon only, and some <code>sbx</code> commands, such as <code>sbx env</code> and <code>sbx kit</code>, are labeled experimental. Docker's docs name the platform hypervisor but not a specific VMM, and I found no published startup-time figure beyond "in seconds."</li>
+</ul>
+<hr>
+<h3>🧭 How to Choose</h3>
+<p>There is no single right answer, only a right answer for your risk.</p>
+<figure class="mermaid-diagram"><img src="/diagrams/ai-agent-sandboxes-explainer-diagram-5.svg" alt="Diagram 5"></figure>
+<p>A short checklist for whichever option you pick:</p>
+<ol>
+<li><strong>Mount only the project.</strong> Never your home directory.</li>
+<li><strong>Keep real credentials out.</strong> Prefer a proxy or short-lived, narrowly scoped tokens, and read-only where you can.</li>
+<li><strong>Start with a closed network</strong> and open specific hosts as you need them.</li>
+<li><strong>Treat repo metadata as code.</strong> Review Git hooks, CI files and agent config before you commit what the agent produced.</li>
+<li><strong>Keep production credentials out of the agent's world entirely.</strong> A read-only role beats a promise.</li>
+<li><strong>Plan for ordinary mistakes, not only attacks.</strong> Design so the agent's worst day, whether it is misled or just overeager, is boring.</li>
+</ol>
+<hr>
+<h3>🧑💻 The Bottom Line</h3>
+<p>The old advice for agent safety was "read every command before you approve it." Human attention does not scale to that. Anthropic's own data shows users accept 93% of prompts, and the time you spend pressing Enter is time the agent is not working.</p>
+<p>The better advice is the one operating systems have followed for decades: <strong>don't rely on the program behaving. Limit what it can reach.</strong></p>
+<ul>
+<li>Approve-everything workflows cost you hours and protect you less than they feel like they do.</li>
+<li>YOLO on your host is full automation of an agent you cannot fully see inside, with your machine attached.</li>
+<li>The risk is broader than attackers. Anthropic's own list includes overeager behavior and honest mistakes, and neither needs a villain.</li>
+<li>A sandbox lets you turn the prompts off <strong>safely</strong>, because the boundary does the job.</li>
+<li>For agents that run arbitrary commands and containers, a <strong>microVM</strong> is a strong fit: a real kernel boundary without the weight of a traditional VM.</li>
+</ul>
+<p>Docker, the company that made containers a household word, now ships microVMs for agents. Containers are still the right tool for software you trust. <strong>An AI agent needs its own space, and it needs isolation from yours.</strong> The tooling is young, and none of it replaces judgment about what you mount and what you hand over. But the direction is clear.</p>
+<p><em>If you want the lighter-weight, in-process flavor of sandboxing, see <a href="/posts/v8-isolates-explainer-p1">Deep Dive into V8 and V8 Isolates</a>.</em></p>
+<hr>
+<h3>📚 References &#x26; Further Reading</h3>
+<ul>
+<li><strong>Anthropic:</strong> <a href="https://www.anthropic.com/research/claude-code-auto-mode">Claude Code auto mode</a> - the 93% figure, the four-reason threat model, the incident log and the 17% false-negative rate.</li>
+<li><strong>Anthropic:</strong> <a href="https://www.anthropic.com/engineering/claude-code-sandboxing">Making Claude Code more secure and autonomous with sandboxing</a> - the 84% prompt reduction and the filesystem plus network isolation design.</li>
+<li><strong>Anthropic:</strong> <a href="https://code.claude.com/docs/en/sandboxing">Bash sandboxing</a> and <a href="https://code.claude.com/docs/en/permission-modes">permission modes</a> in the Claude Code docs.</li>
+<li><strong>Anthropic:</strong> <a href="https://www.anthropic.com/research/agentic-misalignment">Agentic Misalignment</a>.</li>
+<li><strong>OpenAI:</strong> <a href="https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/">Detecting and reducing scheming in AI models</a>, <a href="https://learn.chatgpt.com/docs/cli/reference">Codex CLI reference</a> and <a href="https://learn.chatgpt.com/docs/agent-approvals-security">Codex approvals and security</a>.</li>
+<li><strong>Meta:</strong> <a href="https://ai.meta.com/blog/practical-ai-agent-security/">Agents Rule of Two</a>.</li>
+<li><strong>OWASP:</strong> <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">LLM01: Prompt Injection</a>.</li>
+<li><strong>Incidents:</strong> <a href="https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c">Nx advisory GHSA-cxm3-wv7p-598c</a>, <a href="https://www.wiz.io/blog/s1ngularity-supply-chain-attack">Wiz on s1ngularity</a>, <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53773">Microsoft CVE-2025-53773</a>, <a href="https://github.com/cursor/cursor/security/advisories/GHSA-4cxx-hrm3-49rm">Cursor advisory GHSA-4cxx-hrm3-49rm</a> and <a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/">Fortune on the Replit incident</a>.</li>
+<li><strong>Docker:</strong> <a href="https://docs.docker.com/ai/sandboxes/security/isolation/">Isolation layers</a>, <a href="https://docs.docker.com/sandboxes/credentials/injection/">credential injection</a>, <a href="https://docs.docker.com/sandboxes/network-access/">network access</a>, <a href="https://docs.docker.com/sandboxes-cli/install/">install requirements</a>, <a href="https://docs.docker.com/sandboxes-cli/agents/">supported agents</a>, the <a href="https://www.docker.com/products/docker-sandboxes/">Docker Sandboxes product page</a> and <a href="https://www.docker.com/resources/what-container/">What is a container?</a>.</li>
+<li><strong>Isolation technology:</strong> <a href="https://firecracker-microvm.github.io/">Firecracker</a> and its <a href="https://www.usenix.org/conference/nsdi20/presentation/agache">NSDI '20 paper</a>, <a href="https://gvisor.dev/docs/">gVisor</a> and <a href="https://katacontainers.io/">Kata Containers</a>.</li>
+<li><strong>Hosted sandboxes:</strong> <a href="https://vercel.com/docs/vercel-sandbox">Vercel Sandbox</a>, <a href="https://developers.cloudflare.com/sandbox/">Cloudflare Sandbox</a> and <a href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent">GitHub Copilot cloud sandboxes</a>.</li>
+</ul>a:[["$","$L13",null,{"slug":"ai-agent-sandboxes-explainer"}],["$","$L14",null,{}],["$","article",null,{"className":"mx-auto flex w-full max-w-3xl flex-col gap-10 px-6 pt-12 pb-28","children":[["$","nav",null,{"aria-label":"Breadcrumb","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-1 text-sm text-muted-foreground","children":[["$","li","/",{"className":"flex items-center gap-1","children":[["$","$L15",null,{"href":"/","className":"hover:text-accent","children":"Home"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/#posts",{"className":"flex items-center gap-1","children":[["$","$L15",null,{"href":{"pathname":"/","hash":"posts"},"className":"hover:text-accent","children":"Posts"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/posts/ai-agent-sandboxes-explainer",{"className":"flex items-center gap-1","children":[["$","$L15",null,{"href":"/posts/ai-agent-sandboxes-explainer","className":"hover:text-accent","children":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],null]}]]}]}],["$","header",null,{"className":"space-y-4","children":[["$","p",null,{"className":"text-xs uppercase tracking-[0.3em] text-accent","children":"Article"}],["$","h1",null,{"className":"text-3xl font-semibold leading-tight sm:text-4xl","children":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],["$","div",null,{"className":"flex flex-wrap items-center gap-3 text-sm text-muted-foreground","children":[["$","time",null,{"dateTime":"2026-12-30T00:00:00.000Z","children":"Dec 30, 2026"}],["$","span",null,{"aria-hidden":true,"children":"•"}],["$","span",null,{"children":"20 min read"}],["$","span",null,{"aria-hidden":true,"children":"•"}],["$","$L15",null,{"href":"/about","className":"font-medium text-foreground transition-colors hover:text-accent","children":"Vinay Punera"}],null]}],["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","span","ai-agents",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"ai-agents"}],["$","span","sandboxing",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"sandboxing"}],["$","span","docker-sandboxes",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"docker-sandboxes"}],["$","span","microvm",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"microvm"}],["$","span","prompt-injection",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"prompt-injection"}],["$","span","agent-security",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"agent-security"}],["$","span","firecracker",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"firecracker"}],["$","span","yolo-mode",{"className":"rounded-full border border-border px-3 py-1 text-xs uppercase tracking-wide","children":"yolo-mode"}]]}]]}],["$","$L16",null,{"postTitle":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox","postSlug":"ai-agent-sandboxes-explainer","audio":{"src":"/audio/ai-agent-sandboxes-explainer.m4a","title":"AI narration","duration":"05:46","mimeType":"audio/mp4"}}],["$","$L17",null,{}],["$","$L18",null,{}],["$","div",null,{"className":"overflow-hidden rounded-3xl border border-border bg-muted","children":["$","$L19",null,{"src":"/illustrations/ai-agent-sandboxes-cover.svg","alt":"An abstract illustration of a glowing AI agent inside a translucent cyan virtual machine boundary, with blocked arrows stopped at a dashed barrier separating it from the host laptop.","width":1200,"height":630,"sizes":"(max-width: 768px) 100vw, 768px","className":"h-auto w-full object-cover","priority":true,"placeholder":"$undefined","blurDataURL":"$undefined"}]}],["$","div",null,{"className":"prose prose-neutral dark:prose-invert max-w-none","children":["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$1a"}}]}],"$L1b"]}]]
+1c:I[61765,["/_next/static/chunks/1ec5052ad9e92a43.js","/_next/static/chunks/92c57b9a8af13209.js","/_next/static/chunks/1e4c3f6d1047152e.js","/_next/static/chunks/44e552948a9e3161.js"],"ShareButtons"]
+1b:["$","footer",null,{"className":"flex flex-col gap-6 border-t border-border pt-6","children":[["$","$L1c",null,{"slug":"ai-agent-sandboxes-explainer","title":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],["$","p",null,{"className":"text-sm text-muted-foreground","children":"Enjoyed this read? Share it with your network, or reach out via the about page for collaboration or to just say hi."}],["$","div",null,{"className":"flex flex-col gap-4 border-t border-border pt-6","children":[["$","p",null,{"className":"text-xs uppercase tracking-[0.3em] text-muted-foreground","children":"Keep reading"}],["$","nav",null,{"className":"flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"className":"hidden flex-1 sm:block"}],["$","$L15",null,{"href":"/posts/the-rise-of-small-models-and-hybrid-ai","className":"group inline-flex flex-1 items-center justify-end gap-2 rounded-full border border-border px-4 py-2 text-sm transition hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:justify-end","children":[["$","span",null,{"className":"flex flex-col text-right","children":[["$","span",null,{"className":"text-[11px] uppercase tracking-widest text-muted-foreground","children":"Next"}],["$","span",null,{"className":"font-medium text-foreground group-hover:text-accent","children":"The Rise of Small Models: Why the Future of AI is Hybrid"}]]}],["$","span",null,{"aria-hidden":true,"children":"→"}]]}]]}]]}]]}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/6153d1a363729c2c.js"],"IconMark"]
+d:null
+11:[["$","title","0",{"children":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],["$","meta","1",{"name":"description","content":"Approving every agent command wastes your time, and over a long session the approvals turn into a reflex. Turning the prompts off puts a fully automated agent on your own machine. This explainer covers why the host should not be directly reachable, how containers, microVMs and OS sandboxes compare, and why Docker now ships microVMs for agents."}],["$","meta","2",{"property":"og:title","content":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],["$","meta","3",{"property":"og:description","content":"Approving every agent command wastes your time, and over a long session the approvals turn into a reflex. Turning the prompts off puts a fully automated agent on your own machine. This explainer covers why the host should not be directly reachable, how containers, microVMs and OS sandboxes compare, and why Docker now ships microVMs for agents."}],["$","meta","4",{"property":"og:image","content":"https://vinay.stealthbit.in/illustrations/ai-agent-sandboxes-cover.svg"}],["$","meta","5",{"property":"og:image:width","content":"1200"}],["$","meta","6",{"property":"og:image:height","content":"630"}],["$","meta","7",{"property":"og:image:alt","content":"An abstract illustration of a glowing AI agent inside a translucent cyan virtual machine boundary, with blocked arrows stopped at a dashed barrier separating it from the host laptop."}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"property":"article:published_time","content":"2026-12-30T00:00:00.000Z"}],["$","meta","10",{"property":"article:tag","content":"ai-agents"}],["$","meta","11",{"property":"article:tag","content":"sandboxing"}],["$","meta","12",{"property":"article:tag","content":"docker-sandboxes"}],["$","meta","13",{"property":"article:tag","content":"microvm"}],["$","meta","14",{"property":"article:tag","content":"prompt-injection"}],["$","meta","15",{"property":"article:tag","content":"agent-security"}],["$","meta","16",{"property":"article:tag","content":"firecracker"}],["$","meta","17",{"property":"article:tag","content":"yolo-mode"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Stop YOLO-ing Your AI Agents: Why Your Coding Agent Needs a Sandbox"}],["$","meta","20",{"name":"twitter:description","content":"Approving every agent command wastes your time, and over a long session the approvals turn into a reflex. Turning the prompts off puts a fully automated agent on your own machine. This explainer covers why the host should not be directly reachable, how containers, microVMs and OS sandboxes compare, and why Docker now ships microVMs for agents."}],["$","meta","21",{"name":"twitter:image","content":"https://vinay.stealthbit.in/illustrations/ai-agent-sandboxes-cover.svg"}],["$","link","22",{"rel":"icon","href":"/favicon.ico?favicon.0b3bf435.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","23",{"rel":"icon","href":"/icon.svg?icon.b2b810c7.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","24",{}]]
